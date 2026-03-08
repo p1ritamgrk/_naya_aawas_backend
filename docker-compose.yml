@@ -1,0 +1,17 @@
+#version: '3.8'
+#services:
+#  mongo:
+#    image: mongo:latest
+#    container_name: mongo
+#    ports:
+#      - "27017:27017"   # Exposing MongoDB on the host's port 27017
+#
+#  app:
+#    build: .
+#    container_name: aawas-backend
+#    ports:
+#      - "8090:8090"  # Exposing your Spring Boot app on port 8090
+#    depends_on:
+#      - mongo  # Ensures MongoDB starts first
+#    environment:
+#      SPRING_DATA_MONGODB_URI: mongodb://mongo:27017/your-database  # MongoDB container is reachable by name
